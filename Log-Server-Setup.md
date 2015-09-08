@@ -35,7 +35,7 @@ Not available with plugin method.
 
 **Blocked IPs:** IP Bans. These IP addresses will instantly get kicked as soon as they try to connect.
 
-For info about configuring the Launcher, click here.
+For info about configuring the Launcher, [click here](Server-Launcher).
 
 For info about setting up groups and permissions, click here.
 
