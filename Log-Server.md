@@ -8,7 +8,7 @@
 
 ***
 
-> [**Configuring the Launcher**](Log-Server-Launcher)
+> [**Configuring the Launcher**](Server-Launcher)
 
 > If you are using the Log Server as a plugin, you can skip this step.
 
