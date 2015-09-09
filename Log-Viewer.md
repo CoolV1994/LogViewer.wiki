@@ -2,11 +2,15 @@
 
 # Table of Contents
 
-> [Setting up Rules](Log-Viewer-Rules)
+> [**Setting up Rules**](Log-Viewer-Rules)
+
+> Learn how to set up the Log Viewer to read your logs.
 
 ***
 
-> [Advanced Rule & Tab Configuration](Log-Viewer-Rules-Advanced)
+> [**Advanced Rule & Tab Configuration**](Log-Viewer-Rules-Advanced)
+
+> Take advantage of the Log Viewer by customizing it.
 
 ***
 
