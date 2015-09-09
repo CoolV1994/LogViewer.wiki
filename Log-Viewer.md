@@ -2,7 +2,11 @@
 
 # Table of Contents
 
-> Setting up Rules and Tabs
+> [Setting up Rules](Log-Viewer-Rules)
+
+***
+
+> [Advanced Rule & Tab Configuration](Log-Viewer-Rules-Advanced)
 
 ***
 
