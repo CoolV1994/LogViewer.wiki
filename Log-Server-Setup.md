@@ -37,7 +37,7 @@ Not available with plugin method.
 
 For info about configuring the Launcher, [click here](Server-Launcher).
 
-For info about setting up groups and permissions, click here.
+For info about setting up groups and permissions, [click here](Log-Server-Perms).
 
 Once, the values are set to your liking, click save and this will create a file named `UploadToServer_LogServerConfig.json`.
 
