@@ -10,5 +10,8 @@
 
 ***
 
-> Live Server Log Viewing
+> Live View Server on your PC
 
+***
+
+> Live View Server on the Internet
