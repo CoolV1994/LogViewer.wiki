@@ -14,7 +14,9 @@
 
 ***
 
-> Reading Log Files
+> [**Reading Log Files**](Log-Viewer-Log-Files)
+
+> Learn how to unzip and read your server .log files.
 
 ***
 
