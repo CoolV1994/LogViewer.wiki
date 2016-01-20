@@ -1,4 +1,4 @@
-![Log Server Config Editor (v3.2)](http://i58.tinypic.com/242gyn8.png)
+![Log Server Config Editor (v4.1.1)](http://i66.tinypic.com/dweu55.png)
 
 To make things easier, the Log Viewer includes a configuration editor for the Log Server.
 
@@ -25,7 +25,7 @@ Note: The Log Server uses it's own permission system.
 **Cache Log?** Do you want the server to keep log in memory while you are not connected so that when you next log in, you don't miss any data.
 Not available with plugin method. 
 
-**Clear cache on server reboot?** If you are keeping log cached, do you want that cache cleared when the Minecraft server stops?
+**Clear cache on server start?** If you are keeping log cached, do you want that cache cleared when the Minecraft server starts? This is useful so you can read the log of you server stopping until your server boots back up.
 Not available with plugin method. 
 
 **Allow remote startup?** Should remote users be allowed to start the Minecraft server if it gets shutdown?
@@ -33,13 +33,18 @@ Not available with plugin method.
 
 **Encrypt connections?** Do you want to encrypt the connections between Log Server and Log Viewer?
 
+**Encryption Passphrase:** The pass phrase used to encrypt the connection between the client and the server.
+
 **Blocked IPs:** IP Bans. These IP addresses will instantly get kicked as soon as they try to connect.
 
 For info about configuring the Launcher, [click here](Server-Launcher).
 
 For info about setting up groups and permissions, [click here](Log-Server-Perms).
 
-Once, the values are set to your liking, click save and this will create a file named `UploadToServer_LogServerConfig.json`.
+Once, the values are set to your liking, click save and this will create a file named `LogServerConfig.json`.
+
+After you upload this file to your server make sure to open it up and change the **logServer** option to **true**.
+This setting is false by default so you can reopen you configuration in the editor without having your Log Viewer starting up as a Log Server.
 
 ## Config Files
 
@@ -51,7 +56,6 @@ Once fully configured, you should have these files:
 - `LogServerGroups.json`
 - `LogServerUsers.json`
 - `LauncherConfig.json` - If launching server
-- `Server.key` - If using encryption
 
 If you are launching your server with the Log Server, you will need to upload the config files to the folder containing `Log Viewer.jar`, for most setups this will probably be the same folder as your `minecraft_server.jar`.
 
