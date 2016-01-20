@@ -1,4 +1,4 @@
-![User Editor (v3.2)](http://i57.tinypic.com/35cqzao.png)
+![User Editor (v4.1.1)](http://i67.tinypic.com/vx28v9.png)
 
 In order to do anything remotely with the Log Viewer, you will need an account on that server and optionally permission to do it.
 
