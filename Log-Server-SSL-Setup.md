@@ -1,5 +1,6 @@
 # SSL Basic Setup Guide
 ## Requirements
+* An Already Working Setup!
 * CA Issued Cert
   * [PositiveSSL **TESTED**](https://www.positivessl.com/)
   * [RapidSSL **TESTED**](https://www.rapidssl.com/)
@@ -30,13 +31,13 @@
       * **$PASS** is the password you want for the storage of the keys! **NOT** A CONNECTION PASSWORD
       * **$DOMAIN** is the full host name that you got the certificate for (ex mc.example.com)
       * **$SITE_CERT** is the certificate for the above example host / domain name
-      * **CA_BUNDLE** is the certificate bundle <sup>Described in step **2** as being the **ROOT* and **INTERMEDIATE** _combined_</sup>
+      * **$CA_BUNDLE** is the certificate bundle <sup>Described in step **2** as being the **ROOT* and **INTERMEDIATE** _combined_</sup>
 6. Create your truststore! In the same command prompt window you opened in step 5.1 run:
     1. `java -cp Log\ Viewer.jar com.coolv1994.utils.KeyConverter truststore $PASS $DOMAIN truststore.jks $CA_BUNDLE $SITE_CERT`
       * **$PASS** is the password you want for the storage of the trusted certs! **NOT** A CONNECTION PASSWORD
       * **$DOMAIN** is the full host name that you got the certificate for (ex mc.example.com)
       * **$SITE_CERT** is the certificate for the above example host / domain name
-      * **CA_BUNDLE** is the certificate bundle <sup>Described in step **2** as being the **ROOT* and 
+      * **$CA_BUNDLE** is the certificate bundle <sup>Described in step **2** as being the **ROOT* and 
 7. Enable SSL for the server in your Log Viewer Program
    1. Edit the server and check SSL
 8. Open your servers _LogServerConfig.json_ file and edit the values to look like [example here (just the highlighted part)](https://gist.github.com/MatthewM/d2285453bf646405ac78#file-logserverconfig-json-L10-L14)
